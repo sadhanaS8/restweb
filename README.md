@@ -155,6 +155,9 @@ a:hover {
 }
 
 ```
+
+```
+
 menu.html
 
  <html>
@@ -321,6 +324,8 @@ img {
 }
  
 ```
+```
+
 admin.html
 
 <html>
@@ -464,6 +469,9 @@ img{
 }
 
 ```
+
+```
+
 contactus.html
 
 <html>
