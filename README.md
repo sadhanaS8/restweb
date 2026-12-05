@@ -560,11 +560,9 @@ a:hover{
 
 ```
 ## OUTPUT:
-
-c:\Users\acer\Pictures\Screenshots\Screenshot (39).png
-c:\Users\acer\Pictures\Screenshots\Screenshot (40).png
-c:\Users\acer\Pictures\Screenshots\Screenshot (41).png
-c:\Users\acer\Pictures\Screenshots\Screenshot (42).png
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
