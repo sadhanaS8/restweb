@@ -1,0 +1,86 @@
+
+body {
+    background-color: peachpuff;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Background image */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("f1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-top: 7px;
+}
+
+/* Navigation menu */
+.Menu {
+    text-align: center;
+    font-size: 25px;
+    display: flex;
+    color:rgb(3, 0, 6);
+    justify-content: center;
+    gap: 18px;
+    margin: 20px;
+}
+
+a {
+    color: rgb(29, 30, 3);
+    text-decoration: none;
+}
+
+a:hover {
+    color: blue;
+}
+
+/* Food items */
+.item {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    width: 220px;
+    background-color: rgb(202, 135, 20);
+    border: 1px solid red;
+    padding: 3px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+.price {
+    font-size: 14px;
+}
+
+img {
+    height: 145px;
+    width: 130px;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    width: 100%;
+    background-color: peachpuff;
+    font-size: 23px;
+    padding: 15px 0;
+}
